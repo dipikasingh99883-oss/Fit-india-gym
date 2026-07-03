@@ -1,0 +1,6 @@
+{
+  "name": "Fit India Gym",
+  "description": "Premium luxury gym landing page for Fit India Gym featuring modern equipment, state-of-the-art duct cooling, strength training, cardio zones, and membership plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
